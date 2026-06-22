@@ -1,0 +1,166 @@
+/* =============================================
+   Step 1: Box Model Reset & Base Styles
+   ============================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+    color: #333;
+}
+
+#main-container {
+    width: 960px;
+    margin: 20px auto;
+    background: white;
+}
+
+/* =============================================
+   Step 2: Header & Footer
+   ============================================= */
+#header-box {
+    background-color: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#header-box h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+#header-box p {
+    font-size: 1em;
+    opacity: 0.85;
+}
+
+#footer-box {
+    background-color: #4a90e2;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* =============================================
+   Step 3: Two-Column Float Layout
+   ============================================= */
+#sidebar {
+    float: left;
+    width: 25%;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+#content-area {
+    float: left;
+    width: 75%;
+    padding: 20px;
+}
+
+/* =============================================
+   Step 4: Clearfix — Fix Parent Collapse
+   ============================================= */
+#content-wrapper::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* =============================================
+   Step 5: Sidebar Styles
+   ============================================= */
+#sidebar h2 {
+    font-size: 1.1em;
+    color: #4a90e2;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: 4px;
+}
+
+#sidebar h2:first-child {
+    margin-top: 0;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+#sidebar ul li {
+    margin-bottom: 6px;
+}
+
+#sidebar ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 0.95em;
+}
+
+#sidebar ul li a:hover {
+    color: #4a90e2;
+    text-decoration: underline;
+}
+
+/* =============================================
+   Step 6: Journal Entry Styles
+   ============================================= */
+.journal-entry {
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.entry-image {
+    float: left;
+    margin-right: 15px;
+    border: 12px solid #fff;
+    box-shadow: 0 0 0 2px #333;
+    padding: 8px;
+    background: white;
+}
+
+.entry-title {
+    color: #333;
+    margin-bottom: 6px;
+    font-size: 1.15em;
+}
+
+.entry-date {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.entry-clear {
+    clear: both;
+}
+
+/* =============================================
+   Step 7: Responsive Media Query
+   ============================================= */
+@media (max-width: 768px) {
+    #main-container {
+        width: 100%;
+        margin: 0;
+    }
+
+    #sidebar,
+    #content-area {
+        float: none;
+        width: 100%;
+    }
+
+    #sidebar {
+        margin-bottom: 20px;
+    }
+}
